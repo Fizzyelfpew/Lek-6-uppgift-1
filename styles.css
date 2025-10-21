@@ -1,0 +1,42 @@
+body{
+display: grid;
+grid-template-columns: 1fr 3fr;
+grid-template-rows: 20vh 60vh 20vh ;
+}
+
+img{
+border: solid black;
+max-width: 30%;
+margin-left: 10%;
+border-radius: 30px;
+align-items: center;
+margin-top: 15px;
+}
+nav{
+    border: solid black;
+    margin-right: 30px;
+}
+h1{
+    border: solid black;
+    text-align: center;
+    padding-top: 30px;
+}
+
+main{
+    border: solid black;
+    display:grid;
+    padding: 10px;
+    text-align: center;
+}
+
+article{
+    border: solid black;
+}
+
+footer{
+display: flex;
+border: solid black;
+text-align: center;
+align-items: center;
+justify-content: center;
+}
